@@ -1,5 +1,7 @@
 # 🎯 Visualização de Dados com Python
-    Um pequeno script em Python para análise visual do fluxo migratório para o Canadá entre 1980 e 2013. Utilizando as bibliotecas pandas e matplotlib, o projeto limpa dados estruturados em CSV e gera gráficos estatísticos lineares e comparativos. A solução permite identificar tendências históricas e cruzar informações migratórias de diferentes países da América do Sul de forma rápida e automatizada.
+    Um pequeno script em Python para análise visual do fluxo migratório para o Canadá entre 1980 e 2013. 
+    Utilizando as bibliotecas pandas e matplotlib, o projeto limpa dados estruturados em CSV e gera gráficos estatísticos lineares e comparativos.
+    Permite identificar tendências históricas e cruzar informações migratórias de diferentes países da América do Sul de forma rápida e automatizada.
 
 ## 🔖 Funcionalidades
     - Leitura de Dados: Importação automatizada do arquivo CSV de imigração.
@@ -25,5 +27,5 @@
 ## 👁 Visualizar o projeto com a sua execução
 
 Pelo próprio GitHub, você pode abrir diretamente o arquivo Jupiter:
-[Note-Jupiter: Analise Exploratoria de Dados](https://github.com/leonardo78rs/PythonDataVisualization/blob/main/DataVisualizationPython.ipynb)
+[Note-Jupiter: PhythonDataVisualization](https://github.com/leonardo78rs/PythonDataVisualization/blob/main/DataVisualizationPython.ipynb)
 
